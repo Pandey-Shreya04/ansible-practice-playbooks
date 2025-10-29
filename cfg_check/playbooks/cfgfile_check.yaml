@@ -1,0 +1,7 @@
+---
+- hosts: 127.0.0.1       #loopback for localhost
+  gather_facts: false
+  tasks:
+    - name: Check if configuration file exists
+      ansible.builtin.debug:
+        msg: "{{ ansible_config_file}}"
